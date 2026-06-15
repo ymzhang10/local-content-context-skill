@@ -43,13 +43,13 @@ export KNOWLEDGE_ROOT="$CONTENT_ARCHIVE_ROOT/content-knowledge"
 After publishing this repository:
 
 ```bash
-npx skills add OWNER/local-content-context-skill
+npx skills add ymzhang10/local-content-context-skill
 ```
 
 Manual Codex install:
 
 ```bash
-git clone https://github.com/OWNER/local-content-context-skill.git
+git clone https://github.com/ymzhang10/local-content-context-skill.git
 mkdir -p "$HOME/.codex/skills"
 cp -R local-content-context-skill/skills/* "$HOME/.codex/skills/"
 ```

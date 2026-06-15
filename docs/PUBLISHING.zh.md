@@ -16,7 +16,7 @@ git status --short
 创建并推送：
 
 ```bash
-gh repo create OWNER/local-content-context-skill --public --source=. --remote=origin --push
+gh repo create ymzhang10/local-content-context-skill --public --source=. --remote=origin --push
 ```
 
 发布后检查 README、Actions、`skills/local-content-context/`，确认没有本地档案、照片、表格、`.env` 或生成物。
