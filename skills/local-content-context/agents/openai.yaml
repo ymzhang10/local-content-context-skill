@@ -1,0 +1,6 @@
+interface:
+  display_name: "Local Content Context"
+  short_description: "Load local project facts, privacy rules, channel guidance, and visual standards before content work."
+  default_prompt: "Use $local-content-context to load the local content knowledge base before completing this content task."
+policy:
+  allow_implicit_invocation: true
